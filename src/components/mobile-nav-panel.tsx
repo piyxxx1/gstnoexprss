@@ -25,15 +25,15 @@ export default function MobileNavPanel({ isOpen, onClose, sections }: MobileNavP
   const [activeSection, setActiveSection] = useState<string | null>(null);
 
   // Debug logging
-  console.log('MobileNavPanel render:', { isOpen, sections: sections.length, activeSection });
+
 
   const handleSectionClick = (sectionTitle: string) => {
-    console.log('Section clicked:', sectionTitle);
+
     setActiveSection(sectionTitle);
   };
 
   const handleBackClick = () => {
-    console.log('Back clicked');
+
     setActiveSection(null);
   };
 

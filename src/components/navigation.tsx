@@ -59,8 +59,7 @@ export default function Navigation() {
   // Check if we're on the home page
   const isHomePage = location === '/';
 
-  // Debug logging
-  console.log('Navigation render:', { mobileMenuOpen, isScrolled, isHomePage, location, logoVisible: true });
+
 
   // Handle scroll behavior
   useEffect(() => {
@@ -337,7 +336,7 @@ export default function Navigation() {
                 variant="ghost"
                 size="icon"
                 onClick={() => {
-                  console.log('Mobile menu button clicked, current state:', mobileMenuOpen);
+              
                   setMobileMenuOpen(!mobileMenuOpen);
                 }}
                 className={cn(
